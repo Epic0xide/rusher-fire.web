@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Rusher Fire — Fire Protection Agency</title>
+<style>
+/* ================= GLOBAL ================= */
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif;}
+body{background:#0c0f17;color:#fff;overflow-x:hidden;}
+section{padding:120px 7%;}
+
+/* ================= NAVBAR ================= */
+nav{position:fixed;top:0;left:0;width:100%;padding:22px 7%;display:flex;justify-content:space-between;align-items:center;z-index:1000;background:rgba(0,0,0,0.55);backdrop-filter:blur(15px);border-bottom:1px solid rgba(255,255,255,0.08);} 
+nav .logo{font-size:1.8rem;font-weight:800;color:#ff3131;letter-spacing:1px;}
+nav ul{list-style:none;display:flex;gap:35px;}
+nav ul li a{color:#fff;font-weight:500;transition:.3s;}
+nav ul li a:hover{color:#ff3131;}
+
+/* ================= HERO ================= */
+.hero{height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;background:url('https://images.unsplash.com/photo-1581092795360-8b1d15f41809?auto=format&fit=crop&w=1400&q=80')center/cover no-repeat;position:relative;}
+.hero::after{content:"";position:absolute;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.65);} 
+.hero-content{position:relative;z-index:2;max-width:800px;animation:fadeUp 1.2s ease forwards;}
+.hero h1{font-size:3.7rem;font-weight:900;margin-bottom:18px;line-height:1.15;}
+.hero p{font-size:1.25rem;opacity:.9;margin-bottom:30px;}
+@keyframes fadeUp{from{opacity:0;transform:translateY(50px);}to{opacity:1;transform:translateY(0);}}
+.btn{padding:14px 34px;background:linear-gradient(135deg,#ff1f1f,#0066ff);border-radius:50px;color:#fff;font-weight:600;display:inline-block;transition:.35s;}
+.btn:hover{transform:translateY(-6px)scale(1.07);filter:brightness(1.2);}
+
+/* ================= SERVICES ================= */
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:35px;}
+.service-box{background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);padding:40px;border-radius:18px;transition:.35s;backdrop-filter:blur(10px);}
+.service-box:hover{transform:translateY(-12px);box-shadow:0 0 40px rgba(255,40,40,0.25);}
+.service-box img{width:100%;border-radius:12px;margin-bottom:20px;}
+
+/* ================= ABOUT ================= */
+.about-container{display:flex;flex-wrap:wrap;align-items:center;gap:50px;}
+.about-container img{width:480px;border-radius:18px;box-shadow:0 0 25px rgba(0,0,0,0.5);} 
+.about-text{flex:1;font-size:1.15rem;line-height:1.8;}
+
+/* ================= SHOWCASE / VIDEO ================= */
+.showcase-video{display:flex;justify-content:center;}
+.showcase-video video{width:100%;max-width:900px;border-radius:20px;box-shadow:0 0 40px rgba(0,0,0,0.4);} 
+
+/* ================= CONTACT ================= */
+.contact-box{max-width:700px;margin:auto;background:rgba(255,255,255,0.05);padding:40px;border-radius:18px;border:1px solid rgba(255,255,255,0.1);} 
+.contact-box input,.contact-box textarea{width:100%;padding:16px;margin:15px 0;background:rgba(255,255,255,0.15);border:none;border-radius:12px;color:#fff;} 
+.contact-box button{padding:16px;background:#ff3131;border:none;border-radius:50px;font-weight:600;color:#fff;cursor:pointer;transition:.35s;width:100%;}
+.contact-box button:hover{transform:translateY(-5px)scale(1.05);}
+
+/* ================= FOOTER ================= */
+footer{text-align:center;padding:45px;background:#080a0f;border-top:1px solid rgba(255,255,255,0.1);}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">Rusher Fire</div>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#portfolio">Portfolio</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <h1>Premium Fire Protection Services</h1>
+    <p>Professional safety solutions across Zimbabwe. Led by Director <strong>Danford</strong>, offering nationwide services.</p>
+    <a href="#services" class="btn">Explore Services</a>
+  </div>
+</section>
+
+<section id="services">
+  <h2 class="title" style="text-align:center;margin-bottom:50px;font-size:2.6rem;font-weight:700;">Our Services</h2>
+  <div class="services">
+    <div class="service-box">
+      <img src="https://images.unsplash.com/photo-1592853625601-162d358dff40?auto=format&fit=crop&w=900&q=80" />
+      <h3>Fire Extinguisher Servicing</h3>
+      <p>Refilling, pressure testing, certification & annual maintenance.</p>
+    </div>
+    <div class="service-box">
+      <img src="https://images.unsplash.com/photo-1603354350317-6f7aaa5911c4?auto=format&fit=crop&w=900&q=80" />
+      <h3>Fire Safety Training</h3>
+      <p>Professional training for institutions, industries & offices.</p>
+    </div>
+    <div class="service-box">
+      <img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=900&q=80" />
+      <h3>Safety Audits & Inspections</h3>
+      <p>Complete hazard analysis, compliance inspection & certification.</p>
+    </div>
+    <div class="service-box">
+      <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=80" />
+      <h3>Fire Equipment Installations</h3>
+      <p>Extinguishers, signage, alarms, hoses & suppression systems.</p>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <h2 class="title" style="text-align:center;margin-bottom:50px;font-size:2.6rem;font-weight:700;">About Rusher Fire</h2>
+  <div class="about-container">
+    <img src="https://images.unsplash.com/photo-1579033461380-adb47c3eb938?auto=format&fit=crop&w=1000&q=80" />
+    <div class="about-text">
+      Rusher Fire, led by Director <strong>Danford</strong>, provides certified professional fire protection services nationwide. From our head office in Harare, we deliver installations, maintenance, inspections, and emergency readiness solutions compliant with international fire safety standards.
+    </div>
+  </div>
+</section>
+
+<section id="portfolio">
+  <h2 class="title" style="text-align:center;margin-bottom:50px;font-size:2.6rem;font-weight:700;">Showcase</h2>
+  <div class="showcase-video" style="display:flex;justify-content:center;">
+    <video controls poster="https://images.unsplash.com/photo-1529088746738-278d1f13ff40?auto=format&fit=crop&w=900&q=80" style="width:100%;max-width:900px;border-radius:20px;box-shadow:0 0 40px rgba(0,0,0,0.4);">
+      <source src="https://cdn.coverr.co/videos/coverr-firefighters-in-action-4092/1080p.mp4" type="video/mp4" />
+    </video>
+  </div>
+</section>
+
+<section id="contact">
+  <h2 class="title" style="text-align:center;margin-bottom:50px;font-size:2.6rem;font-weight:700;">Contact Us</h2>
+  <div class="contact-box">
+    <input type="text" placeholder="Full Name" />
+    <input type="email" placeholder="Email Address" />
+    <textarea rows="6" placeholder="Your Message"></textarea>
+    <button>Send Message</button>
+  </div>
+</section>
+
+<footer>
+  © 2025 Rusher Fire — Head Office: Harare, Zimbabwe | Serving Nationwide
+</footer>
+
+</body>
+</html>
